@@ -46,3 +46,34 @@
 * Memasang Codeigniter pada folder htdocs pada XAMPP,Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API
 
 ![buku_alamat_15](https://user-images.githubusercontent.com/62318730/79414195-322fa900-7fd4-11ea-9c4c-71c8906859ef.png)
+
+* Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui command line (cmd)
+
+![buku_alamat_16](https://user-images.githubusercontent.com/62318730/79451590-f961f500-8010-11ea-9336-e1aed315b704.png)
+
+* Menuliskan kode berikut ini pada file **api.service.ts**
+![buku_alamat_17](https://user-images.githubusercontent.com/62318730/79454348-4051e980-8015-11ea-937e-19d1d35f85ed.png)
+
+
+* Membuat Mysql database baru dengan nama buku_alamat
+![buku_alamat_18](https://user-images.githubusercontent.com/62318730/79453403-de44b480-8013-11ea-899b-e6f3498ee1db.png)
+
+* Mengisi sample pada table yang telah di buat tadi
+![buku_alamat_19](https://user-images.githubusercontent.com/62318730/79454483-81e29480-8015-11ea-9e10-4df2279987e1.png)
+
+* Mengubah file pada application/config/database.php dan mengisikan buku_alamat pada atribut database
+![buku_alamat_21](https://user-images.githubusercontent.com/62318730/79458822-937b6a80-801c-11ea-8266-b80dc0ea252c.png)
+
+* Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+![buku_alamat_22](https://user-images.githubusercontent.com/62318730/79459685-d853d100-801d-11ea-9375-bce010cb06c2.png)
+
+* Memeriksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser.
+![buku_alamat_20](https://user-images.githubusercontent.com/62318730/79459840-1d780300-801e-11ea-8725-7a5dcf0abd3f.png)
+
+* Menambahkan kode pada tambah-alamat.component.ts untuk menutup dialog setelah data berhasil disimpan oleh fungsi simpan(data)
+![buku_alamat_23](https://user-images.githubusercontent.com/62318730/79463127-a133ee80-8022-11ea-8488-5541b6c1cfff.png)
+
+* Menambahkan kode pada detail-alamat.component.ts untuk membaca pada komponen HTML
+![buku_alamat_25](https://user-images.githubusercontent.com/62318730/79464276-105e1280-8024-11ea-907e-0aa9b6af6bc8.png)
+
+* Setelah Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini  **ng build --base-href ./**  Perintah tersebut akan menciptakan folder dist pada proyek Angular.
