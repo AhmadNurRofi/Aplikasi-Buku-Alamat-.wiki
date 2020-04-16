@@ -43,3 +43,6 @@
 
 ![buku_alamat_14](https://user-images.githubusercontent.com/62318730/79412681-483b6a80-7fd0-11ea-876a-b967408995fd.png)
 
+* Memasang Codeigniter pada folder htdocs pada XAMPP,Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API
+
+![buku_alamat_15](https://user-images.githubusercontent.com/62318730/79414195-322fa900-7fd4-11ea-9c4c-71c8906859ef.png)
